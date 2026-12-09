@@ -1,0 +1,16 @@
+name: Estrai progetto
+on:
+  push:
+    paths: ['lovemykonos-upload.zip']
+permissions:
+  contents: write
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o -q lovemykonos-upload.zip -d . && git rm -q lovemykonos-upload.zip
+          git checkout HEAD -- .github
+          git config user.name "lovemykonos-bot"; git config user.email "bot@lovemykonos.eu"
+          git add -A; git commit -m "Estrai il progetto" && git push
