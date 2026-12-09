@@ -1,0 +1,31 @@
+{
+ "updated": null,
+ "points": [
+  {
+   "id": "chora",
+   "name": "Chora",
+   "lat": 37.4467,
+   "lon": 25.3289,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "anomera",
+   "name": "Ano Mera",
+   "lat": 37.446,
+   "lon": 25.3985,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  }
+ ]
+}

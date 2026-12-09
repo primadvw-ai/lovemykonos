@@ -1,0 +1,61 @@
+{
+ "_note": "Natale 2026 da mykonosdaily.gr e naxostimes.gr; prodotti tipici dalla redazione, raccolti il 9 dicembre 2026.",
+ "updated": "2026-12-09",
+ "page": {
+  "brand": "Lovemykonos",
+  "email": "info@lovemykonos.eu",
+  "title": {
+   "it": "Sapori dell'isola.",
+   "de": "Geschmack der Insel.",
+   "en": "Island flavours.",
+   "el": "Γεύσεις του νησιού."
+  },
+  "intro": {
+   "it": "A Mykonos non ci sono mercati settimanali: le feste di Natale portano le casette in piazza, il resto dell'anno i prodotti dell'isola si trovano nelle botteghe di Chora e Ano Mera.",
+   "de": "Auf Mykonos gibt es keine Wochenmärkte: zu Weihnachten stehen Buden auf den Plätzen, den Rest des Jahres findet man die Produkte der Insel in den Läden von Chora und Ano Mera.",
+   "en": "Mykonos has no weekly markets: at Christmas there are stalls in the squares, and for the rest of the year island produce is sold in the shops of Chora and Ano Mera.",
+   "el": "Στη Μύκονο δεν υπάρχουν εβδομαδιαίες λαϊκές: τα Χριστούγεννα στήνονται πάγκοι στις πλατείες και τον υπόλοιπο χρόνο τα προϊόντα του νησιού βρίσκονται στα μαγαζιά της Χώρας και της Άνω Μεράς."
+  },
+  "weeklyIntro": {
+   "it": "Da cercare tutto l'anno: la kopanisti, formaggio piccante dell'isola, il louza, salume di maiale, e i dolci alle mandorle di Chora.",
+   "de": "Das ganze Jahr zu suchen: Kopanisti, der würzige Käse der Insel, Louza, der Schweineschinken, und das Mandelgebäck aus Chora.",
+   "en": "Worth looking for all year: kopanisti, the island’s spicy cheese, louza, the cured pork, and the almond sweets of Chora.",
+   "el": "Αξίζει να τα αναζητήσετε όλο τον χρόνο: την κοπανιστή, το πικάντικο τυρί του νησιού, τη λούζα και τα αμυγδαλωτά της Χώρας."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Christmas Village, Gialos",
+   "town": "Chora",
+   "where": "Gialos, by the Town Hall",
+   "sponda": "chora",
+   "from": "2026-12-06",
+   "to": "2027-01-06",
+   "text": {
+    "it": "L'albero acceso il 6 dicembre sul lungomare del Gialos, davanti al municipio, con le iniziative di Natale del Comune fino all'Epifania.",
+    "de": "Der Baum, am 6. Dezember an der Uferpromenade Gialos vor dem Rathaus erleuchtet, mit den Weihnachtsaktionen der Gemeinde bis zum Dreikönigstag.",
+    "en": "The tree lit on 6 December on the Gialos waterfront, in front of the Town Hall, with the municipality’s Christmas programme until Epiphany.",
+    "el": "Το δέντρο που άναψε στις 6 Δεκεμβρίου στον Γιαλό, μπροστά στο Δημαρχείο, με τις χριστουγεννιάτικες εκδηλώσεις του Δήμου ως τα Θεοφάνια."
+   },
+   "url": "https://naxostimes.gr/kyklades/mykonos/251406/mykonos-allagi-programmatos-christougenna-dimos-anastasiadis/",
+   "source": "Naxos Times"
+  },
+  {
+   "name": "Christmas tree, Ano Mera",
+   "town": "Ano Mera",
+   "where": "Main square",
+   "sponda": "anomera",
+   "from": "2026-12-05",
+   "to": "2027-01-06",
+   "text": {
+    "it": "L'albero della piazza di Ano Mera, acceso il 5 dicembre davanti al monastero di Tourliani.",
+    "de": "Der Baum auf dem Platz von Ano Mera, am 5. Dezember vor dem Kloster Tourliani erleuchtet.",
+    "en": "The tree in the Ano Mera square, lit on 5 December in front of the Tourliani monastery.",
+    "el": "Το δέντρο στην πλατεία της Άνω Μεράς, που άναψε στις 5 Δεκεμβρίου μπροστά στη μονή Τουρλιανής."
+   },
+   "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
+   "source": "Mykonos Daily"
+  }
+ ],
+ "markets": []
+}

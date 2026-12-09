@@ -1,0 +1,602 @@
+[
+ {
+  "slug": "lovegarda",
+  "brand": "Lovegarda",
+  "url": "https://lovegarda.eu",
+  "kind": "lago",
+  "lat": 45.62,
+  "lon": 10.66,
+  "area": {
+   "it": "Lago di Garda",
+   "de": "Gardasee",
+   "en": "Lake Garda",
+   "fr": "Lac de Garde",
+   "es": "Lago de Garda",
+   "el": "Λίμνη Γκάρντα"
+  },
+  "claim": {
+   "it": "Il portale del Lago di Garda",
+   "de": "Das Portal zum Gardasee",
+   "en": "The guide to Lake Garda",
+   "fr": "Le portail du lac de Garde",
+   "es": "El portal del Lago de Garda",
+   "el": "Ο οδηγός για τη λίμνη Γκάρντα"
+  },
+  "img": "/img/network/lovegarda.jpg"
+ },
+ {
+  "slug": "loveiseo",
+  "brand": "Loveiseo",
+  "url": "https://loveiseo.eu",
+  "kind": "lago",
+  "lat": 45.7,
+  "lon": 10.08,
+  "area": {
+   "it": "Lago d'Iseo",
+   "de": "Iseosee",
+   "en": "Lake Iseo",
+   "fr": "Lac d'Iseo",
+   "es": "Lago de Iseo",
+   "el": "Λίμνη Ιζέο"
+  },
+  "claim": {
+   "it": "Il portale del Lago d'Iseo",
+   "de": "Das Portal zum Iseosee",
+   "en": "The guide to Lake Iseo",
+   "fr": "Le portail du lac d'Iseo",
+   "es": "El portal del Lago de Iseo",
+   "el": "Ο οδηγός για τη λίμνη Ιζέο"
+  },
+  "img": "/img/network/loveiseo.jpg"
+ },
+ {
+  "slug": "lovecomo",
+  "brand": "Lovecomo",
+  "url": "https://lovecomo.eu",
+  "kind": "lago",
+  "lat": 45.99,
+  "lon": 9.26,
+  "area": {
+   "it": "Lago di Como",
+   "de": "Comer See",
+   "en": "Lake Como",
+   "fr": "Lac de Côme",
+   "es": "Lago de Como",
+   "el": "Λίμνη Κόμο"
+  },
+  "claim": {
+   "it": "Il portale del Lago di Como",
+   "de": "Das Portal zum Comer See",
+   "en": "The guide to Lake Como",
+   "fr": "Le portail du lac de Côme",
+   "es": "El portal del Lago de Como",
+   "el": "Ο οδηγός για τη λίμνη Κόμο"
+  },
+  "img": "/img/network/lovecomo.jpg"
+ },
+ {
+  "slug": "lovemaggiore",
+  "brand": "Lovemaggiore",
+  "url": "https://lovemaggiore.eu",
+  "kind": "lago",
+  "lat": 45.89,
+  "lon": 8.53,
+  "area": {
+   "it": "Lago Maggiore",
+   "de": "Lago Maggiore",
+   "en": "Lake Maggiore",
+   "fr": "Lac Majeur",
+   "es": "Lago Maggiore",
+   "el": "Λίμνη Ματζόρε"
+  },
+  "claim": {
+   "it": "Il portale del Lago Maggiore",
+   "de": "Das Portal zum Lago Maggiore",
+   "en": "The guide to Lake Maggiore",
+   "fr": "Le portail du lac Majeur",
+   "es": "El portal del Lago Maggiore",
+   "el": "Ο οδηγός για τη λίμνη Ματζόρε"
+  },
+  "img": "/img/network/lovemaggiore.jpg"
+ },
+ {
+  "slug": "loveforte",
+  "brand": "Loveforte",
+  "url": "https://loveforte.eu",
+  "kind": "mare",
+  "lat": 43.96,
+  "lon": 10.17,
+  "area": {
+   "it": "Versilia",
+   "de": "Versilia",
+   "en": "Versilia",
+   "fr": "Versilia",
+   "es": "Versilia",
+   "el": "Βερσίλια"
+  },
+  "claim": {
+   "it": "Il portale della Versilia",
+   "de": "Das Portal zur Versilia",
+   "en": "The guide to Versilia",
+   "fr": "Le portail de la Versilia",
+   "es": "El portal de la Versilia",
+   "el": "Ο οδηγός για τη Βερσίλια"
+  },
+  "img": "/img/network/loveforte.jpg"
+ },
+ {
+  "slug": "loveportofino",
+  "brand": "Loveportofino",
+  "url": "https://loveportofino.eu",
+  "kind": "mare",
+  "lat": 44.3,
+  "lon": 9.21,
+  "area": {
+   "it": "Portofino e Tigullio",
+   "de": "Portofino und Tigullio",
+   "en": "Portofino and the Tigullio",
+   "fr": "Portofino et le Tigullio",
+   "es": "Portofino y el Tigullio",
+   "el": "Πορτοφίνο και Τιγκούλιο"
+  },
+  "claim": {
+   "it": "Il portale di Portofino e del Tigullio",
+   "de": "Das Portal zu Portofino und dem Tigullio",
+   "en": "The guide to Portofino and the Tigullio",
+   "fr": "Le portail de Portofino et du Tigullio",
+   "es": "El portal de Portofino y el Tigullio",
+   "el": "Ο οδηγός για το Πορτοφίνο και το Τιγκούλιο"
+  },
+  "img": "/img/network/loveportofino.jpg"
+ },
+ {
+  "slug": "lovesanremo",
+  "brand": "Lovesanremo",
+  "url": "https://lovesanremo.eu",
+  "kind": "mare",
+  "lat": 43.82,
+  "lon": 7.78,
+  "area": {
+   "it": "Riviera dei Fiori",
+   "de": "Blumenriviera",
+   "en": "Riviera dei Fiori",
+   "fr": "Riviera des Fleurs",
+   "es": "Riviera dei Fiori",
+   "el": "Ριβιέρα ντέι Φιόρι"
+  },
+  "claim": {
+   "it": "Il portale della Riviera dei Fiori",
+   "de": "Das Portal zur Blumenriviera",
+   "en": "The guide to the Riviera dei Fiori",
+   "fr": "Le portail de la Riviera des Fleurs",
+   "es": "El portal de la Riviera dei Fiori",
+   "el": "Ο οδηγός για τη Ριβιέρα ντέι Φιόρι"
+  },
+  "img": "/img/network/lovesanremo.jpg"
+ },
+ {
+  "slug": "lovericcione",
+  "brand": "Lovericcione",
+  "url": "https://lovericcione.eu",
+  "kind": "mare",
+  "lat": 44.0,
+  "lon": 12.65,
+  "area": {
+   "it": "Riviera Romagnola",
+   "de": "Riviera Romagnola",
+   "en": "Riviera Romagnola",
+   "fr": "Riviera Romagnola",
+   "es": "Riviera Romagnola",
+   "el": "Ριβιέρα της Ρομάνια"
+  },
+  "claim": {
+   "it": "Il portale della Riviera Romagnola",
+   "de": "Das Portal zur Riviera Romagnola",
+   "en": "The guide to the Riviera Romagnola",
+   "fr": "Le portail de la Riviera Romagnola",
+   "es": "El portal de la Riviera Romagnola",
+   "el": "Ο οδηγός για τη Ριβιέρα της Ρομάνια"
+  },
+  "img": "/img/network/lovericcione.jpg"
+ },
+ {
+  "slug": "lovejesolo",
+  "brand": "Lovejesolo",
+  "url": "https://lovejesolo.eu",
+  "kind": "mare",
+  "lat": 45.5,
+  "lon": 12.64,
+  "area": {
+   "it": "Jesolo",
+   "de": "Jesolo",
+   "en": "Jesolo",
+   "fr": "Jesolo",
+   "es": "Jesolo",
+   "el": "Ιέζολο"
+  },
+  "claim": {
+   "it": "Il portale del litorale di Jesolo",
+   "de": "Das Portal zur Küste von Jesolo",
+   "en": "The guide to the Jesolo coast",
+   "fr": "Le portail du littoral de Jesolo",
+   "es": "El portal de la costa de Jesolo",
+   "el": "Ο οδηγός για τις ακτές του Ιέζολο"
+  },
+  "img": "/img/network/lovejesolo.jpg"
+ },
+ {
+  "slug": "lovelignano",
+  "brand": "Lovelignano",
+  "url": "https://lovelignano.eu",
+  "kind": "mare",
+  "lat": 45.69,
+  "lon": 13.14,
+  "area": {
+   "it": "Lignano Sabbiadoro",
+   "de": "Lignano Sabbiadoro",
+   "en": "Lignano Sabbiadoro",
+   "fr": "Lignano Sabbiadoro",
+   "es": "Lignano Sabbiadoro",
+   "el": "Λινιάνο Σαμπιαντόρο"
+  },
+  "claim": {
+   "it": "Il portale di Lignano Sabbiadoro",
+   "de": "Das Portal zu Lignano Sabbiadoro",
+   "en": "The guide to Lignano Sabbiadoro",
+   "fr": "Le portail de Lignano Sabbiadoro",
+   "es": "El portal de Lignano Sabbiadoro",
+   "el": "Ο οδηγός για το Λινιάνο Σαμπιαντόρο"
+  },
+  "img": "/img/network/lovelignano.jpg"
+ },
+ {
+  "slug": "loveamalfi",
+  "brand": "Loveamalfi",
+  "url": "https://loveamalfi.eu",
+  "kind": "mare",
+  "lat": 40.63,
+  "lon": 14.6,
+  "area": {
+   "it": "Costiera Amalfitana",
+   "de": "Amalfiküste",
+   "en": "Amalfi Coast",
+   "fr": "Côte amalfitaine",
+   "es": "Costa Amalfitana",
+   "el": "Ακτή του Αμάλφι"
+  },
+  "claim": {
+   "it": "Il portale della Costiera Amalfitana",
+   "de": "Das Portal zur Amalfiküste",
+   "en": "The guide to the Amalfi Coast",
+   "fr": "Le portail de la côte amalfitaine",
+   "es": "El portal de la Costa Amalfitana",
+   "el": "Ο οδηγός για την Ακτή του Αμάλφι"
+  },
+  "img": "/img/network/loveamalfi.jpg"
+ },
+ {
+  "slug": "lovecapri",
+  "brand": "Lovecapri",
+  "url": "https://lovecapri.eu",
+  "kind": "mare",
+  "lat": 40.55,
+  "lon": 14.23,
+  "area": {
+   "it": "Isola di Capri",
+   "de": "Insel Capri",
+   "en": "Isle of Capri",
+   "fr": "Île de Capri",
+   "es": "Isla de Capri",
+   "el": "Νησί του Κάπρι"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Capri",
+   "de": "Das Portal zur Insel Capri",
+   "en": "The guide to the island of Capri",
+   "fr": "Le portail de l'île de Capri",
+   "es": "El portal de la isla de Capri",
+   "el": "Ο οδηγός για το νησί του Κάπρι"
+  },
+  "img": "/img/network/lovecapri.jpg"
+ },
+ {
+  "slug": "lovesalento",
+  "brand": "Lovesalento",
+  "url": "https://lovesalento.eu",
+  "kind": "mare",
+  "lat": 40.15,
+  "lon": 18.3,
+  "area": {
+   "it": "Salento",
+   "de": "Salento",
+   "en": "Salento",
+   "fr": "Salento",
+   "es": "Salento",
+   "el": "Σαλέντο"
+  },
+  "claim": {
+   "it": "Il portale del Salento",
+   "de": "Das Portal zum Salento",
+   "en": "The guide to Salento",
+   "fr": "Le portail du Salento",
+   "es": "El portal del Salento",
+   "el": "Ο οδηγός για το Σαλέντο"
+  },
+  "img": "/img/network/lovesalento.jpg"
+ },
+ {
+  "slug": "lovetaormina",
+  "brand": "Lovetaormina",
+  "url": "https://lovetaormina.eu",
+  "kind": "mare",
+  "lat": 37.85,
+  "lon": 15.29,
+  "area": {
+   "it": "Taormina",
+   "de": "Taormina",
+   "en": "Taormina",
+   "fr": "Taormine",
+   "es": "Taormina",
+   "el": "Ταορμίνα"
+  },
+  "claim": {
+   "it": "Il portale di Taormina e della Riviera Ionica",
+   "de": "Das Portal zu Taormina und der Ionischen Riviera",
+   "en": "The guide to Taormina and the Ionian Riviera",
+   "fr": "Le portail de Taormine et de la Riviera ionienne",
+   "es": "El portal de Taormina y la Riviera Jónica",
+   "el": "Ο οδηγός για την Ταορμίνα και την Ιόνια Ριβιέρα"
+  },
+  "img": "/img/network/lovetaormina.jpg"
+ },
+ {
+  "slug": "lovesmeralda",
+  "brand": "Lovesmeralda",
+  "url": "https://lovesmeralda.eu",
+  "kind": "mare",
+  "lat": 41.13,
+  "lon": 9.53,
+  "area": {
+   "it": "Costa Smeralda",
+   "de": "Costa Smeralda",
+   "en": "Costa Smeralda",
+   "fr": "Costa Smeralda",
+   "es": "Costa Esmeralda",
+   "el": "Κόστα Σμεράλντα"
+  },
+  "claim": {
+   "it": "Il portale della Costa Smeralda",
+   "de": "Das Portal zur Costa Smeralda",
+   "en": "The guide to the Costa Smeralda",
+   "fr": "Le portail de la Costa Smeralda",
+   "es": "El portal de la Costa Esmeralda",
+   "el": "Ο οδηγός για την Κόστα Σμεράλντα"
+  },
+  "img": "/img/network/lovesmeralda.jpg"
+ },
+ {
+  "slug": "lovecortina",
+  "brand": "Lovecortina",
+  "url": "https://lovecortina.eu",
+  "kind": "montagna",
+  "lat": 46.54,
+  "lon": 12.14,
+  "area": {
+   "it": "Cortina d'Ampezzo",
+   "de": "Cortina d'Ampezzo",
+   "en": "Cortina d'Ampezzo",
+   "fr": "Cortina d'Ampezzo",
+   "es": "Cortina d'Ampezzo",
+   "el": "Κορτίνα ντ’Αμπέτσο"
+  },
+  "claim": {
+   "it": "Il portale di Cortina d'Ampezzo",
+   "de": "Das Portal zu Cortina d'Ampezzo",
+   "en": "The guide to Cortina d'Ampezzo",
+   "fr": "Le portail de Cortina d'Ampezzo",
+   "es": "El portal de Cortina d'Ampezzo",
+   "el": "Ο οδηγός για την Κορτίνα ντ’Αμπέτσο"
+  },
+  "img": "/img/network/lovecortina.jpg"
+ },
+ {
+  "slug": "lovecampiglio",
+  "brand": "Lovecampiglio",
+  "url": "https://lovecampiglio.eu",
+  "kind": "montagna",
+  "lat": 46.23,
+  "lon": 10.83,
+  "area": {
+   "it": "Madonna di Campiglio",
+   "de": "Madonna di Campiglio",
+   "en": "Madonna di Campiglio",
+   "fr": "Madonna di Campiglio",
+   "es": "Madonna di Campiglio",
+   "el": "Μαντόνα ντι Καμπίλιο"
+  },
+  "claim": {
+   "it": "Il portale di Madonna di Campiglio",
+   "de": "Das Portal zu Madonna di Campiglio",
+   "en": "The guide to Madonna di Campiglio",
+   "fr": "Le portail de Madonna di Campiglio",
+   "es": "El portal de Madonna di Campiglio",
+   "el": "Ο οδηγός για τη Μαντόνα ντι Καμπίλιο"
+  },
+  "img": "/img/network/lovecampiglio.jpg"
+ },
+ {
+  "slug": "lovelivigno",
+  "brand": "Lovelivigno",
+  "url": "https://lovelivigno.eu",
+  "kind": "montagna",
+  "lat": 46.54,
+  "lon": 10.14,
+  "area": {
+   "it": "Livigno",
+   "de": "Livigno",
+   "en": "Livigno",
+   "fr": "Livigno",
+   "es": "Livigno",
+   "el": "Λιβίνιο"
+  },
+  "claim": {
+   "it": "Il portale di Livigno",
+   "de": "Das Portal zu Livigno",
+   "en": "The guide to Livigno",
+   "fr": "Le portail de Livigno",
+   "es": "El portal de Livigno",
+   "el": "Ο οδηγός για το Λιβίνιο"
+  },
+  "img": "/img/network/lovelivigno.jpg"
+ },
+ {
+  "slug": "lovecourmayeur",
+  "brand": "Lovecourmayeur",
+  "url": "https://lovecourmayeur.eu",
+  "kind": "montagna",
+  "lat": 45.79,
+  "lon": 6.97,
+  "area": {
+   "it": "Courmayeur Mont Blanc",
+   "de": "Courmayeur Mont Blanc",
+   "en": "Courmayeur Mont Blanc",
+   "fr": "Courmayeur Mont-Blanc",
+   "es": "Courmayeur Mont Blanc",
+   "el": "Κουρμαγιέρ Μον Μπλαν"
+  },
+  "claim": {
+   "it": "Il portale di Courmayeur Mont Blanc",
+   "de": "Das Portal zu Courmayeur Mont Blanc",
+   "en": "The guide to Courmayeur Mont Blanc",
+   "fr": "Le portail de Courmayeur Mont-Blanc",
+   "es": "El portal de Courmayeur Mont Blanc",
+   "el": "Ο οδηγός για το Κουρμαγιέρ Μον Μπλαν"
+  },
+  "img": "/img/network/lovecourmayeur.jpg"
+ },
+ {
+  "slug": "lovecervinia",
+  "brand": "Lovecervinia",
+  "url": "https://lovecervinia.eu",
+  "kind": "montagna",
+  "lat": 45.93,
+  "lon": 7.63,
+  "area": {
+   "it": "Breuil-Cervinia",
+   "de": "Breuil-Cervinia",
+   "en": "Breuil-Cervinia",
+   "fr": "Breuil-Cervinia",
+   "es": "Breuil-Cervinia",
+   "el": "Μπρόιλ-Τσερβίνια"
+  },
+  "claim": {
+   "it": "Il portale di Breuil-Cervinia",
+   "de": "Das Portal zu Breuil-Cervinia",
+   "en": "The guide to Breuil-Cervinia",
+   "fr": "Le portail de Breuil-Cervinia",
+   "es": "El portal de Breuil-Cervinia",
+   "el": "Ο οδηγός για το Μπρόιλ-Τσερβίνια"
+  },
+  "img": "/img/network/lovecervinia.jpg"
+ },
+ {
+  "slug": "lovetenerife",
+  "brand": "Lovetenerife",
+  "url": "https://lovetenerife.eu",
+  "kind": "mare",
+  "lat": 28.29,
+  "lon": -16.63,
+  "area": {
+   "it": "Tenerife",
+   "de": "Teneriffa",
+   "en": "Tenerife",
+   "fr": "Tenerife",
+   "es": "Tenerife",
+   "el": "Τενερίφη"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Tenerife",
+   "de": "Das Portal zur Insel Teneriffa",
+   "en": "The guide to the island of Tenerife",
+   "fr": "Le portail de l'île de Tenerife",
+   "es": "El portal de la isla de Tenerife",
+   "el": "Ο οδηγός για το νησί της Τενερίφης"
+  },
+  "img": "/img/network/lovetenerife.jpg"
+ },
+ {
+  "slug": "loveformentera",
+  "brand": "Loveformentera",
+  "url": "https://loveformentera.eu",
+  "kind": "mare",
+  "lat": 38.7,
+  "lon": 1.45,
+  "area": {
+   "it": "Formentera",
+   "de": "Formentera",
+   "en": "Formentera",
+   "fr": "Formentera",
+   "es": "Formentera",
+   "el": "Φορμεντέρα"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Formentera",
+   "de": "Das Portal zur Insel Formentera",
+   "en": "The guide to the island of Formentera",
+   "fr": "Le portail de l'île de Formentera",
+   "es": "El portal de la isla de Formentera",
+   "el": "Ο οδηγός για το νησί της Φορμεντέρα"
+  },
+  "img": "/img/network/loveformentera.jpg"
+ },
+ {
+  "slug": "lovemykonos",
+  "brand": "Lovemykonos",
+  "url": "https://lovemykonos.eu",
+  "kind": "mare",
+  "lat": 37.45,
+  "lon": 25.35,
+  "area": {
+   "it": "Mykonos",
+   "de": "Mykonos",
+   "en": "Mykonos",
+   "fr": "Mykonos",
+   "es": "Mykonos",
+   "el": "Μύκονος"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Mykonos",
+   "de": "Das Portal zur Insel Mykonos",
+   "en": "The guide to the island of Mykonos",
+   "fr": "Le portail de l'île de Mykonos",
+   "es": "El portal de la isla de Mykonos",
+   "el": "Ο οδηγός για το νησί της Μυκόνου"
+  },
+  "img": "/img/network/lovemykonos.jpg"
+ },
+ {
+  "slug": "lovesantorini",
+  "brand": "Lovesantorini",
+  "url": "https://lovesantorini.eu",
+  "kind": "mare",
+  "lat": 36.4,
+  "lon": 25.43,
+  "area": {
+   "it": "Santorini",
+   "de": "Santorin",
+   "en": "Santorini",
+   "fr": "Santorin",
+   "es": "Santorini",
+   "el": "Σαντορίνη"
+  },
+  "claim": {
+   "it": "Il portale dell'isola di Santorini",
+   "de": "Das Portal zur Insel Santorin",
+   "en": "The guide to the island of Santorini",
+   "fr": "Le portail de l'île de Santorin",
+   "es": "El portal de la isla de Santorini",
+   "el": "Ο οδηγός για το νησί της Σαντορίνης"
+  },
+  "img": "/img/network/lovesantorini.jpg"
+ }
+]

@@ -1,0 +1,110 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Delos tour from Mykonos",
+   "img": "/img/gyg-delos.jpg",
+   "cat": "cultura",
+   "place": "Chora",
+   "t": {
+    "it": "Delos da Mykonos",
+    "de": "Delos ab Mykonos",
+    "en": "Delos from Mykonos",
+    "el": "Δήλος από τη Μύκονο"
+   },
+   "s": {
+    "it": "Barca e visita guidata del sito",
+    "de": "Boot und Führung durch die Ausgrabungen",
+    "en": "Boat and guided tour of the site",
+    "el": "Καΐκι και ξενάγηση στον χώρο"
+   },
+   "dur": {
+    "it": "4-5 ore",
+    "de": "4-5 Stunden",
+    "en": "4-5 hours",
+    "el": "4-5 ώρες"
+   }
+  },
+  {
+   "q": "Mykonos boat trip",
+   "img": "/img/gyg-barca.jpg",
+   "cat": "barca",
+   "place": "Ornos",
+   "t": {
+    "it": "Mykonos in barca",
+    "de": "Mykonos mit dem Boot",
+    "en": "Mykonos by boat",
+    "el": "Μύκονος με σκάφος"
+   },
+   "s": {
+    "it": "Calette del sud e Rhenia",
+    "de": "Buchten im Süden und Rhenia",
+    "en": "Southern coves and Rhenia",
+    "el": "Κολπίσκοι του νότου και Ρήνεια"
+   },
+   "dur": {
+    "it": "3-6 ore",
+    "de": "3-6 Stunden",
+    "en": "3-6 hours",
+    "el": "3-6 ώρες"
+   }
+  },
+  {
+   "q": "Mykonos walking tour",
+   "img": "/img/gyg-chora.jpg",
+   "cat": "cultura",
+   "place": "Chora",
+   "t": {
+    "it": "Chora a piedi",
+    "de": "Chora zu Fuß",
+    "en": "Chora on foot",
+    "el": "Η Χώρα με τα πόδια"
+   },
+   "s": {
+    "it": "Vicoli, chiese e mulini con una guida",
+    "de": "Gassen, Kirchen und Windmühlen mit Guide",
+    "en": "Lanes, churches and windmills with a guide",
+    "el": "Σοκάκια, εκκλησίες και μύλοι με ξεναγό"
+   },
+   "dur": {
+    "it": "2-3 ore",
+    "de": "2-3 Stunden",
+    "en": "2-3 hours",
+    "el": "2-3 ώρες"
+   }
+  },
+  {
+   "q": "Mykonos cooking class",
+   "img": "/img/gyg-cucina.jpg",
+   "cat": "gusto",
+   "place": "Ano Mera",
+   "t": {
+    "it": "Cucina e sapori",
+    "de": "Küche und Genuss",
+    "en": "Cooking and tastings",
+    "el": "Μαγειρική και γεύσεις"
+   },
+   "s": {
+    "it": "Corsi di cucina e prodotti dell'isola",
+    "de": "Kochkurse und Produkte der Insel",
+    "en": "Cooking classes and island produce",
+    "el": "Μαθήματα μαγειρικής και προϊόντα του νησιού"
+   },
+   "dur": {
+    "it": "3-4 ore",
+    "de": "3-4 Stunden",
+    "en": "3-4 hours",
+    "el": "3-4 ώρες"
+   }
+  }
+ ],
+ "places": {
+  "chora": "Chora",
+  "ano-mera": "Ano Mera",
+  "ornos": "Ornos",
+  "platis-gialos": "Platis Gialos",
+  "agios-stefanos": "Agios Stefanos"
+ }
+}

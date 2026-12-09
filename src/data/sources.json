@@ -1,0 +1,124 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%CE%9C%CF%8D%CE%BA%CE%BF%CE%BD%CE%BF%CF%82%20when%3A7d&hl=el&gl=GR&ceid=GR:el"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Lovemykonos",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Εκεί που οι ιστορίες ζωντανεύουν! (Christmas stories)",
+     "category": "famiglie",
+     "start": "2026-12-11",
+     "end": "2026-12-11",
+     "town": "Chora",
+     "place": "Δημοτική Βιβλιοθήκη",
+     "sponda": "chora",
+     "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
+     "sourceName": "Mykonos Daily"
+    },
+    {
+     "title": "Christmas concert of the Georgios Axiotis Music School",
+     "category": "cultura",
+     "start": "2026-12-12",
+     "end": "2026-12-12",
+     "town": "Chora",
+     "place": "Γρυπάρειο Πολιτιστικό Κέντρο",
+     "sponda": "chora",
+     "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
+     "sourceName": "Mykonos Daily"
+    },
+    {
+     "title": "Εργαστήρι Καράβας (Karavas workshop)",
+     "category": "famiglie",
+     "start": "2026-12-13",
+     "end": "2026-12-13",
+     "town": "Chora",
+     "place": "Matogianni, Αίθουσα του Δήμου",
+     "sponda": "chora",
+     "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
+     "sourceName": "Mykonos Daily"
+    },
+    {
+     "title": "Πικρές Γιορτές (film screening)",
+     "category": "cultura",
+     "start": "2026-12-19",
+     "end": "2026-12-19",
+     "town": "Chora",
+     "place": "Γρυπάρειο Πολιτιστικό Κέντρο",
+     "sponda": "chora",
+     "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
+     "sourceName": "Mykonos Daily"
+    },
+    {
+     "title": "Γκριντς (children’s film)",
+     "category": "famiglie",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "town": "Chora",
+     "place": "Γρυπάρειο Πολιτιστικό Κέντρο",
+     "sponda": "chora",
+     "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
+     "sourceName": "Mykonos Daily"
+    },
+    {
+     "title": "Free admission: Archaeological Museum of Mykonos",
+     "category": "cultura",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "town": "Chora",
+     "place": "Archaeological Museum",
+     "sponda": "chora",
+     "url": "https://cyclades.culture.gov.gr/en/hours-prices/",
+     "sourceName": "Ephorate of Antiquities of Cyclades"
+    },
+    {
+     "title": "Free admission: Archaeological Museum of Mykonos",
+     "category": "cultura",
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "town": "Chora",
+     "place": "Archaeological Museum",
+     "sponda": "chora",
+     "url": "https://cyclades.culture.gov.gr/en/hours-prices/",
+     "sourceName": "Ephorate of Antiquities of Cyclades"
+    },
+    {
+     "title": "Θεοφάνια: Blessing of the waters",
+     "category": "cultura",
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "town": "Chora",
+     "place": "Old Port",
+     "sponda": "chora",
+     "url": "https://wintergreece.gr/destinations/mykonos-jmk/",
+     "sourceName": "Winter Greece"
+    }
+   ]
+  }
+ ],
+ "weather": [
+  {
+   "id": "chora",
+   "name": "Chora",
+   "lat": 37.4467,
+   "lon": 25.3289
+  },
+  {
+   "id": "anomera",
+   "name": "Ano Mera",
+   "lat": 37.446,
+   "lon": 25.3985
+  }
+ ]
+}

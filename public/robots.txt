@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lovemykonos.eu/sitemap-index.xml

@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SEO, type Lang } from '../lib/i18n';
+import { routes, CATS, CAT, DIFF, oneWay, routePath, fmtKm } from '../lib/bike';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const jsonld = crumbs([{ name: 'Lovemykonos', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
+const intro = L({
+  it: `${routes.length} percorsi brevi su un’isola di colline e vento: da Chora a Ornos e Platis Gialos, la salita al faro di Armenistis, la strada per Ano Mera e la discesa a Kalafatis. Per ognuno trovi distanza, dislivello, difficoltà, tracciato, profilo altimetrico e traccia GPX.`,
+  de: `${routes.length} kurze Routen auf einer Insel aus Hügeln und Wind: von Chora nach Ornos und Platis Gialos, der Anstieg zum Leuchtturm Armenistis, die Straße nach Ano Mera und die Abfahrt nach Kalafatis. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} short routes on an island of hills and wind: from Chora to Ornos and Platis Gialos, the climb to Armenistis lighthouse, the road to Ano Mera and the ride down to Kalafatis. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  el: `${routes.length} σύντομες διαδρομές σε ένα νησί με λόφους και αέρα: από τη Χώρα στον Ορνό και τον Πλατύ Γιαλό, η ανάβαση στον φάρο του Αρμενιστή, ο δρόμος για την Άνω Μερά και η κατάβαση στον Καλαφάτη. Για καθεμία θα βρείτε απόσταση, υψομετρική, δυσκολία, σχέδιο, προφίλ και ίχνος GPX.`,
+});
+const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way', el: 'μονή διαδρομή' }) : ''}`;
+---
+<Base lang={lang} title={SEO.bike[lang].t} description={SEO.bike[lang].d} image="/img/hero-1.jpg" alternates={alternates} current="bike" jsonld={jsonld}>
+  <PageHead eyebrow={L({ it: 'Percorsi in bici', de: 'Radrouten', en: 'Bike routes', el: 'Διαδρομές με ποδήλατο' })} title={L({"it": "Mykonos in bici, tra vento e mare.", "de": "Mykonos mit dem Rad, zwischen Wind und Meer.", "en": "Mykonos by bike, between wind and sea.", "el": "Μύκονος με ποδήλατο, ανάμεσα στον αέρα και τη θάλασσα."})} intro={intro} crumbs={[['Lovemykonos', url(lang)], [T.nav.bike, '']]}>
+    <nav class="bk-chips" aria-label={T.nav.bike}>
+      {CATS.map((c) => <a class="chip" href={`#${c}`}>{CAT[c].label[lang]} <small>{routes.filter((r) => r.cat === c).length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {CATS.map((c) => (
+      <section class="bk-cat" id={c}>
+        <div class="bk-cat-head">
+          <div>
+            <div class="eyebrow">{CAT[c].label[lang]}</div>
+            <h2>{CAT[c].claim[lang]}</h2>
+            <p>{CAT[c].intro[lang]}</p>
+          </div>
+        </div>
+        <div class="bk-grid">
+          {routes.filter((r) => r.cat === c).map((r) => { const p = routePath(r.poly, 320, 200, 18); return (
+            <a class="bk-card" href={url(lang, 'bike', r.slug)}>
+              <div class="bk-map">
+                <svg viewBox="0 0 320 200" aria-hidden="true"><path d={p.d} />{p.start && <circle cx={p.start[0]} cy={p.start[1]} r="5" />}</svg>
+                <span class="bk-n">{String(r.n).padStart(2, '0')}</span>
+              </div>
+              <div class="bk-body">
+                <span class={`bk-diff d-${r.diff}`}>{DIFF[r.diff][lang]}</span>
+                <h3>{r.name}</h3>
+                <div class="bk-stats"><span>{kmLabel(r)}</span><span>↗ {r.gain} m</span></div>
+                <p>{r.start.split(',')[0]}{r.family ? L({ it: ' · per famiglie', de: ' · für Familien', en: ' · family-friendly', el: ' · για οικογένειες' }) : ''}</p>
+              </div>
+            </a>
+          ); })}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info">
+      <div>
+        <h2>{L({ it: 'Pedalare in sicurezza', de: 'Sicher unterwegs', en: 'Ride safely', el: 'Ποδηλατήστε με ασφάλεια' })}</h2>
+        <ul>
+          <li>{L({ it: 'Casco sempre, e bici controllata prima di partire: freni, luci e gomme.', de: 'Immer Helm tragen und das Rad vor der Fahrt prüfen: Bremsen, Licht und Reifen.', en: 'Always wear a helmet and check your bike before setting off: brakes, lights and tyres.', el: 'Φοράτε πάντα κράνος και ελέγξτε το ποδήλατο πριν ξεκινήσετε: φρένα, φώτα και ελαστικά.' })}</li>
+          <li>{L({ it: 'Luci accese e catarifrangenti, soprattutto al tramonto e sulle strade di collina.', de: 'Licht an und Reflektoren, vor allem bei Sonnenuntergang und auf den Hügelstraßen.', en: 'Lights on and reflectors, especially at sunset and on hill roads.', el: 'Αναμμένα φώτα και ανακλαστικά, ειδικά το σούρουπο και στους ορεινούς δρόμους.' })}</li>
+          <li>{L({ it: 'Segnala ogni manovra, mantieni la distanza e niente telefono durante la marcia.', de: 'Jedes Manöver anzeigen, Abstand halten und kein Handy während der Fahrt.', en: 'Signal every move, keep your distance and no phone while riding.', el: 'Δείχνετε κάθε κίνηση, κρατάτε απόσταση και χωρίς κινητό την ώρα που ποδηλατείτε.' })}</li>
+          <li>{L({ it: 'Porta con te acqua, un kit di riparazione e i documenti.', de: 'Wasser, Flickzeug und Ausweis dabeihaben.', en: 'Carry water, a repair kit and your ID.', el: 'Έχετε μαζί νερό, κιτ επισκευής και ταυτότητα.' })}</li>
+        </ul>
+      </div>
+      <div>
+        <h2>{L({ it: 'E-bike e strade', de: 'E-Bike und Straßen', en: 'E-bikes and roads', el: 'Ηλεκτρικά ποδήλατα και δρόμοι' })}</h2>
+        <p>{L({"it": "Mykonos è piccola ma collinare, e il meltemi d'estate soffia forte: l'e-bike è la scelta più comoda. Le strade sono strette e d'estate trafficate, d'inverno quasi vuote. I noleggi sono a Chora e nelle località del sud.", "de": "Mykonos ist klein, aber hügelig, und im Sommer weht der Meltemi kräftig: Das E-Bike ist die bequemste Wahl. Die Straßen sind eng, im Sommer voll, im Winter fast leer. Verleihe gibt es in Chora und in den Orten im Süden.", "en": "Mykonos is small but hilly, and in summer the meltemi blows hard: an e-bike is the easiest choice. Roads are narrow, busy in summer and almost empty in winter. Rentals are in Chora and in the southern resorts.", "el": "Η Μύκονος είναι μικρή αλλά λοφώδης και το καλοκαίρι το μελτέμι φυσά δυνατά: το ηλεκτρικό ποδήλατο είναι η πιο άνετη επιλογή. Οι δρόμοι είναι στενοί, γεμάτοι το καλοκαίρι και σχεδόν άδειοι τον χειμώνα. Ενοικιάσεις υπάρχουν στη Χώρα και στα χωριά του νότου."})}</p>
+        <p><a class="lnk" href={url(lang, 'mercati')}>{L({ it: 'I mercati della settimana', de: 'Die Wochenmärkte', en: 'Weekly markets', el: 'Εβδομαδιαίες αγορές' })} →</a><br /><a class="lnk" href={url(lang, 'esperienze')}>{L({"it": "Cosa fare a Mykonos", "de": "Erlebnisse auf Mykonos", "en": "Things to do in Mykonos", "el": "Τι να κάνετε στη Μύκονο"})} →</a></p>
+      </div>
+    </aside>
+    <p class="verify">{L({ it: 'Tracciati calcolati su dati © OpenStreetMap contributors (ODbL). ', de: 'Routen berechnet mit Daten © OpenStreetMap contributors (ODbL). ', en: 'Routes calculated from © OpenStreetMap contributors data (ODbL). ', el: 'Οι διαδρομές υπολογίστηκαν με δεδομένα © OpenStreetMap contributors (ODbL). ' })}{L({ it: 'Le condizioni di strade, ciclabili e sentieri cambiano con meteo e stagioni: prima di partire verifica il percorso e le tue capacità.', de: 'Der Zustand von Straßen, Radwegen und Pfaden ändert sich mit Wetter und Jahreszeit: Route und eigene Fähigkeiten vor dem Start prüfen.', en: 'Road, cycle path and trail conditions change with weather and seasons: check the route and your own ability before setting off.', el: 'Η κατάσταση δρόμων, ποδηλατοδρόμων και μονοπατιών αλλάζει με τον καιρό και την εποχή: ελέγξτε τη διαδρομή και τις δυνάμεις σας πριν ξεκινήσετε.' })}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

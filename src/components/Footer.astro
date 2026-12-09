@@ -1,0 +1,35 @@
+---
+import NetworkFooter from './NetworkFooter.astro';
+import { netLabel } from '../lib/network';
+import { t, url, type Lang } from '../lib/i18n';
+import { settings } from '../lib/data';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = t(lang);
+const F = T.footer;
+const cols = [
+  { h: F.colLake, links: [[T.nav.esperienze, url(lang, 'esperienze')], [T.nav.eventi, url(lang, 'eventi')], [T.nav.mercati, url(lang, 'mercati')], [T.nav.bike, url(lang, 'bike')], [{"it": "Natale a Mykonos", "de": "Weihnachten auf Mykonos", "en": "Christmas in Mykonos", "el": "Χριστούγεννα στη Μύκονο"}[lang], url(lang, 'notizie', 'christmas-in-mykonos-2026')], [{"it": "Mykonos d'inverno", "de": "Mykonos im Winter", "en": "Mykonos in winter", "el": "Η Μύκονος τον χειμώνα"}[lang], url(lang, 'notizie', 'mykonos-in-winter')], [{"it": "Come arrivare", "de": "Anreise", "en": "Getting there", "el": "Πώς να έρθετε"}[lang], url(lang, 'notizie', 'getting-to-mykonos')], [T.nav.notizie, url(lang, 'notizie')], [T.nav.localita, url(lang, 'localita')]] },
+  { h: F.colInfo, links: [[F.about2, url(lang, 'chi')], [T.nav.partner, url(lang, 'partner')], [F.privacy, url(lang, 'privacy')], [netLabel(lang), url(lang, 'network' as any)]] },
+];
+const social = [['ig', 'Instagram', settings.social.instagram], ['fb', 'Facebook', settings.social.facebook], ['tt', 'TikTok', settings.social.tiktok], ['yt', 'YouTube', settings.social.youtube]].filter((s) => s[2]);
+---
+<footer>
+  <div class="fgrid wrap">
+    <div class="fbrand">
+      <img src="/img/logo-dark.png" alt="Love Mykonos" width="254" height="57" loading="lazy" />
+      <p>{F.about}</p>
+      {social.length > 0 && <div class="social">{social.map(([k, n, h]) => <a href={h} aria-label={n} rel="noopener"><svg class="ico"><use href={`#i-${k}`} /></svg></a>)}</div>}
+    </div>
+    {cols.map((c) => (
+      <div class="fcol">
+        <button type="button" aria-expanded="false">{c.h}<svg class="ico"><use href="#i-down" /></svg></button>
+        <div class="links">{c.links.map(([l, h]) => <a href={h}>{l}</a>)}</div>
+      </div>
+    ))}
+  </div>
+  <NetworkFooter lang={lang} />
+  <div class="legal wrap">
+    <span>© {new Date().getFullYear()} Lovemykonos · {settings.company}</span>
+    <div><span>{F.sponsored}</span><a href={'mailto:' + settings.contactEmail}>{settings.contactEmail}</a></div>
+  </div>
+</footer>
