@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-19T19:50:11.387Z",
+ "updated": "2026-12-20T04:57:47.640Z",
  "events": [
-  {
-   "id": "film-screening-2026-12-19",
-   "category": "cultura",
-   "title": "Πικρές Γιορτές (film screening)",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "town": "Chora",
-   "place": "Γρυπάρειο Πολιτιστικό Κέντρο",
-   "sponda": "chora",
-   "url": "https://mykonosdaily.gr/christougenna-sti-mykono-2026-programma-ekdiloseon/",
-   "sourceName": "Mykonos Daily",
-   "source": "redazione"
-  },
   {
    "id": "free-admission-archaeological-museum-of-mykonos-2026-12-20",
    "category": "cultura",
