@@ -103,6 +103,50 @@
      "sponda": "chora",
      "url": "https://wintergreece.gr/destinations/mykonos-jmk/",
      "sourceName": "Winter Greece"
+    },
+    {
+     "title": "Free admission: Archaeological Museum of Mykonos",
+     "category": "cultura",
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "town": "Chora",
+     "place": "Archaeological Museum",
+     "sponda": "chora",
+     "url": "https://cyclades.culture.gov.gr/en/hours-prices/",
+     "sourceName": "Ephorate of Antiquities of Cyclades"
+    },
+    {
+     "title": "Free admission: Archaeological Museum of Mykonos",
+     "category": "cultura",
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "town": "Chora",
+     "place": "Archaeological Museum",
+     "sponda": "chora",
+     "url": "https://cyclades.culture.gov.gr/en/hours-prices/",
+     "sourceName": "Ephorate of Antiquities of Cyclades"
+    },
+    {
+     "title": "Free admission: Archaeological Museum of Mykonos",
+     "category": "cultura",
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "town": "Chora",
+     "place": "Archaeological Museum",
+     "sponda": "chora",
+     "url": "https://cyclades.culture.gov.gr/en/hours-prices/",
+     "sourceName": "Ephorate of Antiquities of Cyclades"
+    },
+    {
+     "title": "Καθαρά Δευτέρα (Clean Monday): kites and koulouma",
+     "category": "famiglie",
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "town": "Chora",
+     "place": "",
+     "sponda": "chora",
+     "url": "https://www.timeanddate.com/holidays/greece/clean-monday",
+     "sourceName": "Time and Date"
     }
    ]
   }
