@@ -7,6 +7,7 @@ image: "/img/loc-chora.jpg"
 source: "AllStarBasket.gr"
 sourceUrl: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcTdWRUtpTlZZUlUwRVZLWVI4OUFJU2o5NHFqMWRNQTNOcE1rcjNWWEItT09Xd1BxT1JXZ2pxeUxsZmlLWUxwVlZEbUQ2NEYzX3d6MFNfM0thb1JKazBJTnl1MkgxU3ZNOWFoVHR3bmhEb3dTNDJacUM5Zkg3eVFwMURxemc0ZElGX3I3SWlxbWRTbWJ0YVZIRDJlbi1qTV9jc2g1OXZqWXJLbk5zdWMtY24wazgzMlp4d2I1QmhVQUFvSzA?oc=5"
 news: true
+draft: true
 ---
 Bella vittoria in trasferta per la squadra di basket di Mykonos. A Patrasso, nel Peloponneso occidentale, i biancoblù hanno battuto il Promitheas con il punteggio di 84-72.
 

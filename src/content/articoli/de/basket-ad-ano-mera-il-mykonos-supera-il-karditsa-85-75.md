@@ -8,6 +8,7 @@ image: "/img/loc-anomera.jpg"
 source: "Ελεύθερος Τύπος"
 sourceUrl: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczkzUllpNkk4R1FlT05XdjAwMVRmdm1YOW9JdmZVaV8xTjJxcVByQWtZbm9QT1dtVDMwTWhQSk5Fcm5mOTRIbmtST1pnaVl4U1BUcEZYTVp6ZnlPaVR0azljeGlGbTVsbkh0WXVmMVhZU04wVVc3ZDhRRkVJd3h5X0F2WUVlS2pqaC1GTjdNdDlUWGdpODJLQVM0YWRPSzljVmNybFE5Y0NlS3dC?oc=5"
 news: true
+draft: true
 ---
 Ein erfreulicher Abend für den Basketball auf Mykonos: In Ano Mera, dem Dorf im Inselinneren, wo die Mannschaft ihre Heimspiele austrägt, besiegte das Team von der Insel Karditsa mit 85:75.
 

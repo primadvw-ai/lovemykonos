@@ -7,6 +7,7 @@ image: "/img/hero-2.jpg"
 source: "Neos Kosmos"
 sourceUrl: "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNXzZqOG1IbDQ0anZ2Z25zQmtmWU1FYWZwMXJISHF4LVZlbzhkZWE1SW15di1jSlRYZW1CWkR6SHV5dXlkaGZrSWI4WjRUMnB5WTVGQWVtamt1b1Fpd2ZyQ2JuMS1mbmFEZ0tiZTBIdXZGQ1cyTUJZdmw5UWNJSkwyb0pTcWlVZENmNC1RVi0ydWp1aDJmT2g4ZkhNN3l3djhaMk44WU9wSi0yallOdG94WUxsNlBPOC03RjRVX3Nhb3FGRVZITVgwbGZjMEtTR3ZncHhGOWNudHRZQ1VJRmp6UHNvWUhBeEtpMmZzVE13MElPdw?oc=5"
 news: true
+draft: true
 ---
 Mykonos has an emblem with feathers and a first name. He is Petros the Pelican, who has been a trademark of the island for 70 years.
 

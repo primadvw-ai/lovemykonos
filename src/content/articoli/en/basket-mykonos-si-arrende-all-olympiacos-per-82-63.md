@@ -7,6 +7,7 @@ image: "/img/hero-2.jpg"
 source: "ΤΟ ΒΗΜΑ"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlNORnd5cEJwMlNTOHpVNTN5MDZTZUJtclhxR0M0dVBLXzZ0ZkhaOWRRa0FZZmNkaEhsMXl4amtPX0xscUNzZ2pCZkpMQ3l4WmhoSHBwT1RjM3RpdzlHYklYVnFwVUlXSXlRRGNuRDZScHdITkRvdU9mY1NRZmN1bllTZGV4Zi1WckpES0dnaWpGNlJSSTBxbHdhVEMzUGJCdjFUOE9FNk0?oc=5"
 news: true
+draft: true
 ---
 It was a tough day for Mykonos on the basketball court. The team that carries the island's name was beaten 82-63 by Olympiacos.
 

@@ -7,6 +7,7 @@ image: "/img/hero-2.jpg"
 source: "ΤΟ ΒΗΜΑ"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlNORnd5cEJwMlNTOHpVNTN5MDZTZUJtclhxR0M0dVBLXzZ0ZkhaOWRRa0FZZmNkaEhsMXl4amtPX0xscUNzZ2pCZkpMQ3l4WmhoSHBwT1RjM3RpdzlHYklYVnFwVUlXSXlRRGNuRDZScHdITkRvdU9mY1NRZmN1bllTZGV4Zi1WckpES0dnaWpGNlJSSTBxbHdhVEMzUGJCdjFUOE9FNk0?oc=5"
 news: true
+draft: true
 ---
 Giornata difficile per il Mykonos del basket. La squadra che porta il nome dell'isola è stata battuta dall'Olympiacos con il punteggio di 82-63.
 
