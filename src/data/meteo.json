@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-31T06:18:22.575Z",
+ "updated": "2026-12-31T11:09:06.115Z",
  "points": [
   {
    "id": "chora",
    "name": "Chora",
    "lat": 37.4467,
    "lon": 25.3289,
-   "temp": 10.5,
-   "code": 0,
-   "wind": 4.1,
-   "gust": 8.6,
-   "dir": 232,
+   "temp": 15.2,
+   "code": 1,
+   "wind": 14.6,
+   "gust": 27.4,
+   "dir": 213,
    "dirName": "SO",
-   "time": "2026-12-31T07:15"
+   "time": "2026-12-31T12:00"
   },
   {
    "id": "anomera",
    "name": "Ano Mera",
    "lat": 37.446,
    "lon": 25.3985,
-   "temp": 10.1,
-   "code": 0,
-   "wind": 4.2,
-   "gust": 9.4,
-   "dir": 239,
+   "temp": 14.7,
+   "code": 1,
+   "wind": 14.7,
+   "gust": 27.4,
+   "dir": 211,
    "dirName": "SO",
-   "time": "2026-12-31T07:15"
+   "time": "2026-12-31T12:00"
   }
  ]
 }
