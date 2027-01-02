@@ -8,6 +8,28 @@
    "gnews": true,
    "filter": true,
    "url": "https://news.google.com/rss/search?q=%CE%9C%CF%8D%CE%BA%CE%BF%CE%BD%CE%BF%CF%82%20when%3A7d&hl=el&gl=GR&ceid=GR:el"
+  },
+  {
+   "id": "mykonosdaily",
+   "name": "Mykonos Daily",
+   "type": "rss",
+   "filter": false,
+   "url": "https://mykonosdaily.gr/feed/"
+  },
+  {
+   "id": "cyclades24",
+   "name": "Cyclades24",
+   "type": "rss",
+   "filter": true,
+   "url": "https://www.cyclades24.gr/feed/"
+  },
+  {
+   "id": "gnews-en",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=Mykonos%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   }
  ],
  "events": [
